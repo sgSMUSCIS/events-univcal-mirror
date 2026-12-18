@@ -1,0 +1,204 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<rss xmlns:x-wr="http://www.w3.org/2002/12/cal/prod/Apple_Comp_628d9d8459c556fa#" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:x-trumba="http://schemas.trumba.com/rss/x-trumba" xmlns:x-microsoft="http://schemas.microsoft.com/x-microsoft" xmlns:xCal="urn:ietf:params:xml:ns:xcal" version="2.0">
+	<channel>
+		<title>School of Computing and Information Systems</title>
+		<link>http://sis.smu.edu.sg/events</link>
+		<description />
+		<language>en-us</language>
+		<lastBuildDate>17 Dec 2026 00:43:24 GMT</lastBuildDate>
+		<image>
+			<title>Calendar Feed powered by Trumba</title>
+			<url>https://www.trumba.com/images/trumba_logo_sm.gif</url>
+			<link>http://sis.smu.edu.sg/events</link>
+		</image>
+		<xCal:prodid>-//Trumba Corporation//Trumba Calendar Services 0.11.26417//EN</xCal:prodid>
+		<xCal:version>2.0</xCal:version>
+		<xCal:method>PUBLISH</xCal:method>
+		<xCal:calscale>GREGORIAN</xCal:calscale>
+		<xCal:calname>School of Computing and Information Systems</xCal:calname>
+		<xCal:timezone>Asia/Singapore</xCal:timezone>
+		<item>
+			<title>SMU Postgraduate Coffee Session in December</title>
+			<description>Zoom or In-person
+Location will be sent to confirmed attendees 
+Monday, December 21, 2026 
+
+SMU Postgraduate Coffee Session in December</description>
+			<link>http://sis.smu.edu.sg/events?trumbaEmbed=view%3Devent%26eventid%3D214973723</link>
+			<x-trumba:ealink>https://www.trumba.com/eventactions/SMU_SchoolInfoSys#/actions/4meux8fs9dvk7kn54e2gv19crk</x-trumba:ealink>
+			<category>2026/12/21 (Mon)</category>
+			<pubDate>20 Dec 2026 16:00:00 GMT</pubDate>
+			<guid isPermaLink="false">http://uid.trumba.com/event/214973723</guid>
+			<xCal:summary>SMU Postgraduate Coffee Session in December</xCal:summary>
+			<xCal:location>Zoom or In-person
+Location will be sent to confirmed attendees</xCal:location>
+			<xCal:dtstart>2026-12-20T16:00:00Z</xCal:dtstart>
+			<x-trumba:localstart tzAbbr="MPST" tzCode="215">2026-12-21T00:00:00</x-trumba:localstart>
+			<x-trumba:formatteddatetime>Monday, December 21, 2026</x-trumba:formatteddatetime>
+			<xCal:dtend>2026-12-21T16:00:00Z</xCal:dtend>
+			<x-trumba:localend tzAbbr="MPST" tzCode="215">2026-12-22T00:00:00</x-trumba:localend>
+			<x-microsoft:cdo-alldayevent>true</x-microsoft:cdo-alldayevent>
+			<xCal:description />
+			<xCal:uid>http://uid.trumba.com/event/214973723</xCal:uid>
+			<x-trumba:customfield name="Event Type" id="21" type="number">SMU_NextWeb_InfoSessions</x-trumba:customfield>
+			<x-trumba:customfield name="Event image" id="40" type="uri" imageWidth="460" imageHeight="310">https://www.trumba.com/i/DgATo-SzjFm5tpIzKbD9k5se.jpg</x-trumba:customfield>
+			<x-trumba:customfield name="RSVP" id="37849" type="text">&lt;a href="https://calendly.com/chrisng-fstn/smuccsmanilanov26" target="_blank"&gt;&lt;a href="https://pgpp.smu.edu.sg/acton/media/47220/cs-lp-coffeesessionsg-202612?utm_source=web&amp;amp;utm_medium=social&amp;amp;utm_campaign=cs_mba_sg_20261201&amp;amp;utm_content=events-calendar_link_register" target="_blank"&gt;&lt;img src="https://www.trumba.com/i/DgAXUv1k44EDfQnAhuTMBo7T.png" width="68" height="35"&gt;&lt;/a&gt;&lt;/a&gt;</x-trumba:customfield>
+			<x-trumba:customfield name="Reserve a seat" id="33896" type="uri">https://pgpp.smu.edu.sg/acton/media/47220/cs-lp-coffeesessionsg-202612?utm_source=web&amp;utm_medium=social&amp;utm_campaign=cs_mba_sg_20261201&amp;utm_content=events-calendar_link_register</x-trumba:customfield>
+			<x-trumba:customfield name="Event Details" id="37907" type="text">SMU Masters Coffee Sessions December 2026&lt;ul&gt;&lt;li value="1" dir="ltr"&gt;&lt;b&gt;&lt;strong&gt;When:&lt;/strong&gt;&lt;/b&gt; Every Monday, Wednesday, and Friday from 2 to 23 December 2026&lt;/li&gt;&lt;li value="2" dir="ltr"&gt;&lt;b&gt;&lt;strong&gt;Time:&lt;/strong&gt;&lt;/b&gt; 10.00am–1.00pm and 3.00pm–6.00pm (Singapore time)&lt;/li&gt;&lt;li value="3" dir="ltr"&gt;&lt;b&gt;&lt;strong&gt;Format:&lt;/strong&gt;&lt;/b&gt; 30 minutes, one-to-one, on campus or online&lt;/li&gt;&lt;/ul&gt;Choosing the right master's programme is a big step. Book a 30-minute one-to-one chat with our SMU team to find the SMU Masters programme that fits your career goals, get feedback on your profile, and ask about admissions, scholarships, and life in Singapore.
+&amp;nbsp;
+Slots are limited. We will email the meeting point or Zoom link to confirmed attendees.</x-trumba:customfield>
+			<x-trumba:customfield name="Type" id="36046" type="text">Information Sessions</x-trumba:customfield>
+			<x-trumba:customfield name="Subject" id="36047" type="text">Accounting,Business,Economics,Law,Social Sciences &amp; Humanities</x-trumba:customfield>
+			<x-trumba:customfield name="Audience" id="36048" type="text">Public</x-trumba:customfield>
+			<x-trumba:categorycalendar>School of Computing and Information Systems|Master of IT in Business|Public Events</x-trumba:categorycalendar>
+		</item>
+		<item>
+			<title>SMU Postgraduate Coffee Session in December</title>
+			<description>Zoom or In-person
+Location will be sent to confirmed attendees 
+Wednesday, December 23, 2026 
+
+SMU Postgraduate Coffee Session in December</description>
+			<link>http://sis.smu.edu.sg/events?trumbaEmbed=view%3Devent%26eventid%3D214973724</link>
+			<x-trumba:ealink>https://www.trumba.com/eventactions/SMU_SchoolInfoSys#/actions/0md7hgb528x2rz38h0a3brsdfc</x-trumba:ealink>
+			<category>2026/12/23 (Wed)</category>
+			<pubDate>22 Dec 2026 16:00:00 GMT</pubDate>
+			<guid isPermaLink="false">http://uid.trumba.com/event/214973724</guid>
+			<xCal:summary>SMU Postgraduate Coffee Session in December</xCal:summary>
+			<xCal:location>Zoom or In-person
+Location will be sent to confirmed attendees</xCal:location>
+			<xCal:dtstart>2026-12-22T16:00:00Z</xCal:dtstart>
+			<x-trumba:localstart tzAbbr="MPST" tzCode="215">2026-12-23T00:00:00</x-trumba:localstart>
+			<x-trumba:formatteddatetime>Wednesday, December 23, 2026</x-trumba:formatteddatetime>
+			<xCal:dtend>2026-12-23T16:00:00Z</xCal:dtend>
+			<x-trumba:localend tzAbbr="MPST" tzCode="215">2026-12-24T00:00:00</x-trumba:localend>
+			<x-microsoft:cdo-alldayevent>true</x-microsoft:cdo-alldayevent>
+			<xCal:description />
+			<xCal:uid>http://uid.trumba.com/event/214973724</xCal:uid>
+			<x-trumba:customfield name="Event Type" id="21" type="number">SMU_NextWeb_InfoSessions</x-trumba:customfield>
+			<x-trumba:customfield name="Event image" id="40" type="uri" imageWidth="460" imageHeight="310">https://www.trumba.com/i/DgATo-SzjFm5tpIzKbD9k5se.jpg</x-trumba:customfield>
+			<x-trumba:customfield name="RSVP" id="37849" type="text">&lt;a href="https://calendly.com/chrisng-fstn/smuccsmanilanov26" target="_blank"&gt;&lt;a href="https://pgpp.smu.edu.sg/acton/media/47220/cs-lp-coffeesessionsg-202612?utm_source=web&amp;amp;utm_medium=social&amp;amp;utm_campaign=cs_mba_sg_20261201&amp;amp;utm_content=events-calendar_link_register" target="_blank"&gt;&lt;img src="https://www.trumba.com/i/DgAXUv1k44EDfQnAhuTMBo7T.png" width="68" height="35"&gt;&lt;/a&gt;&lt;/a&gt;</x-trumba:customfield>
+			<x-trumba:customfield name="Reserve a seat" id="33896" type="uri">https://pgpp.smu.edu.sg/acton/media/47220/cs-lp-coffeesessionsg-202612?utm_source=web&amp;utm_medium=social&amp;utm_campaign=cs_mba_sg_20261201&amp;utm_content=events-calendar_link_register</x-trumba:customfield>
+			<x-trumba:customfield name="Event Details" id="37907" type="text">SMU Masters Coffee Sessions December 2026&lt;ul&gt;&lt;li value="1" dir="ltr"&gt;&lt;b&gt;&lt;strong&gt;When:&lt;/strong&gt;&lt;/b&gt; Every Monday, Wednesday, and Friday from 2 to 23 December 2026&lt;/li&gt;&lt;li value="2" dir="ltr"&gt;&lt;b&gt;&lt;strong&gt;Time:&lt;/strong&gt;&lt;/b&gt; 10.00am–1.00pm and 3.00pm–6.00pm (Singapore time)&lt;/li&gt;&lt;li value="3" dir="ltr"&gt;&lt;b&gt;&lt;strong&gt;Format:&lt;/strong&gt;&lt;/b&gt; 30 minutes, one-to-one, on campus or online&lt;/li&gt;&lt;/ul&gt;Choosing the right master's programme is a big step. Book a 30-minute one-to-one chat with our SMU team to find the SMU Masters programme that fits your career goals, get feedback on your profile, and ask about admissions, scholarships, and life in Singapore.
+&amp;nbsp;
+Slots are limited. We will email the meeting point or Zoom link to confirmed attendees.</x-trumba:customfield>
+			<x-trumba:customfield name="Type" id="36046" type="text">Information Sessions</x-trumba:customfield>
+			<x-trumba:customfield name="Subject" id="36047" type="text">Accounting,Business,Economics,Law,Social Sciences &amp; Humanities</x-trumba:customfield>
+			<x-trumba:customfield name="Audience" id="36048" type="text">Public</x-trumba:customfield>
+			<x-trumba:categorycalendar>School of Computing and Information Systems|Master of IT in Business|Public Events</x-trumba:categorycalendar>
+		</item>
+		<item>
+			<title>Agentic Software Engineering Beyond Code and Engineers</title>
+			<description>Meeting Room 4-1, Level 4. SMU SCIS 2, Singapore 178903 
+Monday, January 4, 2027, 10 - 10:30am 
+
+Agentic Software Engineering Beyond Code and Engineers
+
+Some claim software engineering is „dead“ because AI agents can now easily generate „good code". But software engineering has never been only about code. Software projects often fail because of misunderstood or misaligned user needs rather than technical issues. As Brooks famously stated, „the hardest single part of building a software system is deciding precisely what to build.“ Since AI agents can also decide on requirements and designs, this talk explores to what extent this (and other) fundamental software engineering challenges persist in the agentic era.
+
+Reflecting on my own research journey, I will particularly discuss how the community tried to tackle this challenge first by analysing user and feedback data and then, with the emergence of frontier AI models, by generating requirements, designs, and feedback. I will argue that the misunderstanding and misalignment challenge still holds and is shifting from a user-developer and a developer-AI space to a user-AI-developer space. For such a triangular alignment, the quality of interactions and feedback (by and to users, AI, and developers) is more important than ever. 
+
+More info: computing.smu.edu.sg…: 
+https://computing.smu.edu.sg/newsletter/research-seminar-walid-maalej-agentic-software-engineering-beyond-code-and-engineers?newsletter</description>
+			<link>http://sis.smu.edu.sg/events?trumbaEmbed=view%3Devent%26eventid%3D215626723</link>
+			<x-trumba:ealink>https://www.trumba.com/eventactions/SMU_SchoolInfoSys#/actions/cb2spu4nw76j2ahsx6g7p47ap8</x-trumba:ealink>
+			<category>2027/01/04 (Mon)</category>
+			<pubDate>04 Jan 2027 02:00:00 GMT</pubDate>
+			<guid isPermaLink="false">http://uid.trumba.com/event/215626723</guid>
+			<xCal:summary>Agentic Software Engineering Beyond Code and Engineers</xCal:summary>
+			<xCal:location>Meeting Room 4-1, Level 4. SMU SCIS 2, Singapore 178903</xCal:location>
+			<xCal:dtstart>2027-01-04T02:00:00Z</xCal:dtstart>
+			<x-trumba:localstart tzAbbr="MPST" tzCode="215">2027-01-04T10:00:00</x-trumba:localstart>
+			<x-trumba:formatteddatetime>Monday, January 4, 2027, 10 - 10:30am</x-trumba:formatteddatetime>
+			<xCal:dtend>2027-01-04T02:30:00Z</xCal:dtend>
+			<x-trumba:localend tzAbbr="MPST" tzCode="215">2027-01-04T10:30:00</x-trumba:localend>
+			<x-microsoft:cdo-alldayevent>false</x-microsoft:cdo-alldayevent>
+			<xCal:description>Some claim software engineering is „dead“ because AI agents can now easily generate „good code". But software engineering has never been only about code. Software projects often fail because of misunderstood or misaligned user needs rather than technical issues. As Brooks famously stated, „the hardest single part of building a software system is deciding precisely what to build.“ Since AI agents can also decide on requirements and designs, this talk explores to what extent this (and other) fundamental software engineering challenges persist in the agentic era. 
+
+Reflecting on my own research journey, I will particularly discuss how the community tried to tackle this challenge first by analysing user and feedback data and then, with the emergence of frontier AI models, by generating requirements, designs, and feedback. I will argue that the misunderstanding and misalignment challenge still holds and is shifting from a user-developer and a developer-AI space to a user-AI-developer space. For such a triangular alignment, the quality of interactions and feedback (by and to users, AI, and developers) is more important than ever.</xCal:description>
+			<xCal:uid>http://uid.trumba.com/event/215626723</xCal:uid>
+			<x-trumba:customfield name="Event Type" id="21" type="number">SMU_NextWeb_Common_01</x-trumba:customfield>
+			<x-trumba:customfield name="Subtitle" id="36498" type="text">Research Seminar by Walid MAALEJ</x-trumba:customfield>
+			<x-trumba:customfield name="Event image" id="40" type="uri" imageWidth="1333" imageHeight="750">https://www.trumba.com/i/DgBbH2uT9IrSOn-X1j7XzIXS.jpg</x-trumba:customfield>
+			<x-trumba:customfield name="Contact" id="36083" type="text">scisseminars@smu.edu.sg</x-trumba:customfield>
+			<x-trumba:customfield name="Speaker Details" id="37781" type="text">&lt;img src="https://computing.smu.edu.sg/sites/scis.smu.edu.sg/files/2026-12/maalej.png"&gt;&lt;br /&gt;&lt;b&gt;&lt;strong style="color: rgb(0, 0, 0); background-color: rgb(255, 255, 255);"&gt;Walid MAALEJ&lt;/strong&gt;&lt;/b&gt;&lt;br /&gt;&lt;span style="color: rgb(0, 0, 0); background-color: rgb(255, 255, 255);"&gt;Head of Software Engineering and AI&amp;nbsp;&lt;/span&gt;&lt;br /&gt;&lt;span style="color: rgb(0, 0, 0); background-color: rgb(255, 255, 255);"&gt;Hasso Plattner Institut&lt;/span&gt;&lt;hr /&gt;&lt;span style="color: rgb(80, 80, 80); background-color: rgb(255, 255, 255);"&gt;Walid MAALEJ is an award-winning software professor, passionate mentor, and a world citizen. Hoping to inspire future tech leaders, he combines in his classes reflective critical thinking with ai and fun activities, often involving industrial and societal stakeholders. His research interests include Software Engineering with and for AI, Modern Requirements and Design, User Empowerment, as well as Software Knowledge and Comprehension. His work has been adopted by major software vendors such as SAP, Siemens, Google, and Microsoft, has received a.o. three consecutive Most Influential Paper Awards, and was cited by the US and UK governments. &amp;nbsp;More info: &lt;/span&gt;&lt;a href="http://maalej.info/" dir="ltr"&gt;http://maalej.info/&lt;/a&gt;&lt;span style="color: rgb(80, 80, 80); background-color: rgb(255, 255, 255);"&gt;.&lt;/span&gt;</x-trumba:customfield>
+			<x-trumba:customfield name="RSVP" id="37849" type="text">&lt;a href="https://forms.cloud.microsoft/pages/responsepage.aspx?id=ynmKyZpakUeiQ_Bq_WdGTbOXO7ktpRtBsn62WuekYtpUMk1NQ005NjUwQVI2MlU0VDgySlcxRkZDVi4u&amp;amp;route=shorturl" target="_blank"&gt;&lt;a href="https://forms.cloud.microsoft/pages/responsepage.aspx?id=ynmKyZpakUeiQ_Bq_WdGTbOXO7ktpRtBsn62WuekYtpUMVpBWlU2MVVZNVRKUVVXQTUwT0IyNzFNVC4u&amp;amp;route=shorturl" target="_blank"&gt;&lt;img src="https://www.trumba.com/i/DgAXUv1k44EDfQnAhuTMBo7T.png" width="68" height="35"&gt;&lt;/a&gt;&lt;/a&gt;</x-trumba:customfield>
+			<x-trumba:customfield name="Reserve a seat" id="33896" type="uri">https://forms.cloud.microsoft/pages/responsepage.aspx?id=ynmKyZpakUeiQ_Bq_WdGTbOXO7ktpRtBsn62WuekYtpUMVpBWlU2MVVZNVRKUVVXQTUwT0IyNzFNVC4u&amp;route=shorturl</x-trumba:customfield>
+			<x-trumba:customfield name="Type" id="36046" type="text">Seminars &amp; Workshops</x-trumba:customfield>
+			<x-trumba:customfield name="Subject" id="36047" type="text">Information Technology &amp; Systems</x-trumba:customfield>
+			<x-trumba:customfield name="Audience" id="36048" type="text">Academic Community,Current Student,Public</x-trumba:customfield>
+			<x-trumba:categorycalendar>School of Computing and Information Systems</x-trumba:categorycalendar>
+			<x-trumba:weblink>https://computing.smu.edu.sg/newsletter/research-seminar-walid-maalej-agentic-software-engineering-beyond-code-and-engineers?newsletter</x-trumba:weblink>
+		</item>
+		<item>
+			<title>SMU: Novena Coffee Session</title>
+			<description>238 Thomson Road #02-04 &amp; #02-K1 Velocity @ Novena Square, Singapore 307683 
+Tuesday, January 12, 11am - Thursday, January 14, 2027, 4pm 
+
+SMU: Novena Coffee Session</description>
+			<link>http://sis.smu.edu.sg/events?trumbaEmbed=view%3Devent%26eventid%3D215138489</link>
+			<x-trumba:ealink>https://www.trumba.com/eventactions/SMU_SchoolInfoSys#/actions/g3t1pjay18xg6sf1bddbsthgx3</x-trumba:ealink>
+			<category>2027/01/12 (Tue)</category>
+			<pubDate>12 Jan 2027 03:00:00 GMT</pubDate>
+			<guid isPermaLink="false">http://uid.trumba.com/event/215138489</guid>
+			<xCal:summary>SMU: Novena Coffee Session</xCal:summary>
+			<xCal:location>238 Thomson Road #02-04 &amp; #02-K1 Velocity @ Novena Square, Singapore 307683</xCal:location>
+			<xCal:dtstart>2027-01-12T03:00:00Z</xCal:dtstart>
+			<x-trumba:localstart tzAbbr="MPST" tzCode="215">2027-01-12T11:00:00</x-trumba:localstart>
+			<x-trumba:formatteddatetime>Tuesday, January 12, 11am - Thursday, January 14, 2027, 4pm</x-trumba:formatteddatetime>
+			<xCal:dtend>2027-01-14T08:00:00Z</xCal:dtend>
+			<x-trumba:localend tzAbbr="MPST" tzCode="215">2027-01-14T16:00:00</x-trumba:localend>
+			<x-microsoft:cdo-alldayevent>false</x-microsoft:cdo-alldayevent>
+			<xCal:description />
+			<xCal:uid>http://uid.trumba.com/event/215138489</xCal:uid>
+			<x-trumba:customfield name="Event Type" id="21" type="number">SMU_NextWeb_InfoSessions</x-trumba:customfield>
+			<x-trumba:customfield name="Event image" id="40" type="uri" imageWidth="900" imageHeight="420">https://www.trumba.com/i/DgDsHeivcJr1ND2Ld7lpp%2AHT.jpg</x-trumba:customfield>
+			<x-trumba:customfield name="RSVP" id="37849" type="text">&lt;a href="https://pgpp.smu.edu.sg/acton/media/47220/cs-lp-coffeesessionjp-202612" target="_blank"&gt;&lt;a href="https://pgpp.smu.edu.sg/acton/media/47220/cs-lp-coffeesessionnovena-202701" target="_blank"&gt;&lt;img src="https://www.trumba.com/i/DgAXUv1k44EDfQnAhuTMBo7T.png" width="68" height="35"&gt;&lt;/a&gt;&lt;/a&gt;</x-trumba:customfield>
+			<x-trumba:customfield name="Reserve a seat" id="33896" type="uri">https://pgpp.smu.edu.sg/acton/media/47220/cs-lp-coffeesessionnovena-202701</x-trumba:customfield>
+			<x-trumba:customfield name="Event Details" id="37907" type="text">Join us for an insightful session to ​​discover ​​how ​​our post-graduate programmes ​​can support your personal and professional aspirations. ​​
+
+Our Admissions Advisors will speak with you directly to provide detailed guidance on the application process and to discuss the financial aid and scholarship opportunities that may be available to you.
+
+For a pre-application assessment, please bring along a copy of your resume for a personalised review. Kindly note that sessions may be conducted in a group setting.</x-trumba:customfield>
+			<x-trumba:customfield name="Type" id="36046" type="text">Information Sessions</x-trumba:customfield>
+			<x-trumba:customfield name="Subject" id="36047" type="text">Accounting,Business,Economics,Law,Social Sciences &amp; Humanities</x-trumba:customfield>
+			<x-trumba:customfield name="Audience" id="36048" type="text">Public</x-trumba:customfield>
+			<x-trumba:categorycalendar>School of Computing and Information Systems|Master of IT in Business|Public Events</x-trumba:categorycalendar>
+		</item>
+		<item>
+			<title>SMU: Tokyo Coffee Session</title>
+			<description>Mitsui Garden Hotel Ginza Tsukiji, 4 Chome-7-1 Tsukiji, Chuo City, Tokyo 104-0045, Japan 
+Friday, January 15, 6pm - Saturday, January 16, 2027, 4pm 
+
+SMU Healthcare Coffee Sessions</description>
+			<link>http://sis.smu.edu.sg/events?trumbaEmbed=view%3Devent%26eventid%3D215136369</link>
+			<x-trumba:ealink>https://www.trumba.com/eventactions/SMU_SchoolInfoSys#/actions/s17fszxm141pxku1pu2bf9ra7u</x-trumba:ealink>
+			<category>2027/01/15 (Fri)</category>
+			<pubDate>15 Jan 2027 10:00:00 GMT</pubDate>
+			<guid isPermaLink="false">http://uid.trumba.com/event/215136369</guid>
+			<xCal:summary>SMU: Tokyo Coffee Session</xCal:summary>
+			<xCal:location>Mitsui Garden Hotel Ginza Tsukiji, 4 Chome-7-1 Tsukiji, Chuo City, Tokyo 104-0045, Japan</xCal:location>
+			<xCal:dtstart>2027-01-15T10:00:00Z</xCal:dtstart>
+			<x-trumba:localstart tzAbbr="MPST" tzCode="215">2027-01-15T18:00:00</x-trumba:localstart>
+			<x-trumba:formatteddatetime>Friday, January 15, 6pm - Saturday, January 16, 2027, 4pm</x-trumba:formatteddatetime>
+			<xCal:dtend>2027-01-16T08:00:00Z</xCal:dtend>
+			<x-trumba:localend tzAbbr="MPST" tzCode="215">2027-01-16T16:00:00</x-trumba:localend>
+			<x-microsoft:cdo-alldayevent>false</x-microsoft:cdo-alldayevent>
+			<xCal:description />
+			<xCal:uid>http://uid.trumba.com/event/215136369</xCal:uid>
+			<x-trumba:customfield name="Event Type" id="21" type="number">SMU_NextWeb_InfoSessions</x-trumba:customfield>
+			<x-trumba:customfield name="Event image" id="40" type="uri" imageWidth="900" imageHeight="420">https://www.trumba.com/i/DgA-AajTNwyag7Ly9-Jc0fcH.jpg</x-trumba:customfield>
+			<x-trumba:customfield name="RSVP" id="37849" type="text">&lt;a href="https://pgpp.smu.edu.sg/acton/media/47220/cs-lp-coffeesessiontokyo-202612" target="_blank"&gt;&lt;a href="https://pgpp.smu.edu.sg/acton/media/47220/cs-lp-coffeesessiontokyo-202701" target="_blank"&gt;&lt;img src="https://www.trumba.com/i/DgAXUv1k44EDfQnAhuTMBo7T.png" width="68" height="35"&gt;&lt;/a&gt;&lt;/a&gt;</x-trumba:customfield>
+			<x-trumba:customfield name="Reserve a seat" id="33896" type="uri">https://pgpp.smu.edu.sg/acton/media/47220/cs-lp-coffeesessiontokyo-202701</x-trumba:customfield>
+			<x-trumba:customfield name="Event Details" id="37907" type="text">Join us for an insightful session to ​​discover ​​how ​​our post-graduate programmes ​​can support your personal and professional aspirations. ​​
+
+Our Admissions Advisors will speak with you directly to provide detailed guidance on the application process and to discuss the financial aid and scholarship opportunities that may be available to you.
+
+For a pre-application assessment, please bring along a copy of your resume for a personalised review. Kindly note that sessions may be conducted in a group setting.</x-trumba:customfield>
+			<x-trumba:customfield name="Type" id="36046" type="text">Information Sessions</x-trumba:customfield>
+			<x-trumba:customfield name="Subject" id="36047" type="text">Accounting,Business,Economics,Law,Social Sciences &amp; Humanities</x-trumba:customfield>
+			<x-trumba:customfield name="Audience" id="36048" type="text">Public</x-trumba:customfield>
+			<x-trumba:categorycalendar>School of Computing and Information Systems|Master of IT in Business|Public Events</x-trumba:categorycalendar>
+		</item>
+	</channel>
+</rss>

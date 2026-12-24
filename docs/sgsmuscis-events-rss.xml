@@ -1,0 +1,173 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<rss xmlns:x-wr="http://www.w3.org/2002/12/cal/prod/Apple_Comp_628d9d8459c556fa#" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:x-trumba="http://schemas.trumba.com/rss/x-trumba" xmlns:x-microsoft="http://schemas.microsoft.com/x-microsoft" xmlns:xCal="urn:ietf:params:xml:ns:xcal" version="2.0">
+	<channel>
+		<title>School of Computing and Information Systems</title>
+		<link>http://sis.smu.edu.sg/events</link>
+		<description />
+		<language>en-us</language>
+		<lastBuildDate>23 Dec 2026 05:54:29 GMT</lastBuildDate>
+		<image>
+			<title>Calendar Feed powered by Trumba</title>
+			<url>https://www.trumba.com/images/trumba_logo_sm.gif</url>
+			<link>http://sis.smu.edu.sg/events</link>
+		</image>
+		<xCal:prodid>-//Trumba Corporation//Trumba Calendar Services 0.11.26423//EN</xCal:prodid>
+		<xCal:version>2.0</xCal:version>
+		<xCal:method>PUBLISH</xCal:method>
+		<xCal:calscale>GREGORIAN</xCal:calscale>
+		<xCal:calname>School of Computing and Information Systems</xCal:calname>
+		<xCal:timezone>Asia/Singapore</xCal:timezone>
+		<item>
+			<title>Agentic Software Engineering Beyond Code and Engineers</title>
+			<description>Meeting Room 4-1, Level 4. SMU SCIS 2, Singapore 178903 
+Monday, January 4, 2027, 10 - 10:30am 
+
+Agentic Software Engineering Beyond Code and Engineers
+
+Some claim software engineering is „dead“ because AI agents can now easily generate „good code". But software engineering has never been only about code. Software projects often fail because of misunderstood or misaligned user needs rather than technical issues. As Brooks famously stated, „the hardest single part of building a software system is deciding precisely what to build.“ Since AI agents can also decide on requirements and designs, this talk explores to what extent this (and other) fundamental software engineering challenges persist in the agentic era.
+
+Reflecting on my own research journey, I will particularly discuss how the community tried to tackle this challenge first by analysing user and feedback data and then, with the emergence of frontier AI models, by generating requirements, designs, and feedback. I will argue that the misunderstanding and misalignment challenge still holds and is shifting from a user-developer and a developer-AI space to a user-AI-developer space. For such a triangular alignment, the quality of interactions and feedback (by and to users, AI, and developers) is more important than ever. 
+
+More info: computing.smu.edu.sg…: 
+https://computing.smu.edu.sg/newsletter/research-seminar-walid-maalej-agentic-software-engineering-beyond-code-and-engineers?newsletter</description>
+			<link>http://sis.smu.edu.sg/events?trumbaEmbed=view%3Devent%26eventid%3D215626723</link>
+			<x-trumba:ealink>https://www.trumba.com/eventactions/SMU_SchoolInfoSys#/actions/cb2spu4nw76j2ahsx6g7p47ap8</x-trumba:ealink>
+			<category>2027/01/04 (Mon)</category>
+			<pubDate>04 Jan 2027 02:00:00 GMT</pubDate>
+			<guid isPermaLink="false">http://uid.trumba.com/event/215626723</guid>
+			<xCal:summary>Agentic Software Engineering Beyond Code and Engineers</xCal:summary>
+			<xCal:location>Meeting Room 4-1, Level 4. SMU SCIS 2, Singapore 178903</xCal:location>
+			<xCal:dtstart>2027-01-04T02:00:00Z</xCal:dtstart>
+			<x-trumba:localstart tzAbbr="MPST" tzCode="215">2027-01-04T10:00:00</x-trumba:localstart>
+			<x-trumba:formatteddatetime>Monday, January 4, 2027, 10 - 10:30am</x-trumba:formatteddatetime>
+			<xCal:dtend>2027-01-04T02:30:00Z</xCal:dtend>
+			<x-trumba:localend tzAbbr="MPST" tzCode="215">2027-01-04T10:30:00</x-trumba:localend>
+			<x-microsoft:cdo-alldayevent>false</x-microsoft:cdo-alldayevent>
+			<xCal:description>Some claim software engineering is „dead“ because AI agents can now easily generate „good code". But software engineering has never been only about code. Software projects often fail because of misunderstood or misaligned user needs rather than technical issues. As Brooks famously stated, „the hardest single part of building a software system is deciding precisely what to build.“ Since AI agents can also decide on requirements and designs, this talk explores to what extent this (and other) fundamental software engineering challenges persist in the agentic era. 
+
+Reflecting on my own research journey, I will particularly discuss how the community tried to tackle this challenge first by analysing user and feedback data and then, with the emergence of frontier AI models, by generating requirements, designs, and feedback. I will argue that the misunderstanding and misalignment challenge still holds and is shifting from a user-developer and a developer-AI space to a user-AI-developer space. For such a triangular alignment, the quality of interactions and feedback (by and to users, AI, and developers) is more important than ever.</xCal:description>
+			<xCal:uid>http://uid.trumba.com/event/215626723</xCal:uid>
+			<x-trumba:customfield name="Event Type" id="21" type="number">SMU_NextWeb_Common_01</x-trumba:customfield>
+			<x-trumba:customfield name="Subtitle" id="36498" type="text">Research Seminar by Walid MAALEJ</x-trumba:customfield>
+			<x-trumba:customfield name="Event image" id="40" type="uri" imageWidth="1333" imageHeight="750">https://www.trumba.com/i/DgBbH2uT9IrSOn-X1j7XzIXS.jpg</x-trumba:customfield>
+			<x-trumba:customfield name="Contact" id="36083" type="text">scisseminars@smu.edu.sg</x-trumba:customfield>
+			<x-trumba:customfield name="Speaker Details" id="37781" type="text">&lt;img src="https://computing.smu.edu.sg/sites/scis.smu.edu.sg/files/2026-12/maalej.png"&gt;&lt;br /&gt;&lt;b&gt;&lt;strong style="color: rgb(0, 0, 0); background-color: rgb(255, 255, 255);"&gt;Walid MAALEJ&lt;/strong&gt;&lt;/b&gt;&lt;br /&gt;&lt;span style="color: rgb(0, 0, 0); background-color: rgb(255, 255, 255);"&gt;Head of Software Engineering and AI&amp;nbsp;&lt;/span&gt;&lt;br /&gt;&lt;span style="color: rgb(0, 0, 0); background-color: rgb(255, 255, 255);"&gt;Hasso Plattner Institut&lt;/span&gt;&lt;hr /&gt;&lt;span style="color: rgb(80, 80, 80); background-color: rgb(255, 255, 255);"&gt;Walid MAALEJ is an award-winning software professor, passionate mentor, and a world citizen. Hoping to inspire future tech leaders, he combines in his classes reflective critical thinking with ai and fun activities, often involving industrial and societal stakeholders. His research interests include Software Engineering with and for AI, Modern Requirements and Design, User Empowerment, as well as Software Knowledge and Comprehension. His work has been adopted by major software vendors such as SAP, Siemens, Google, and Microsoft, has received a.o. three consecutive Most Influential Paper Awards, and was cited by the US and UK governments. &amp;nbsp;More info: &lt;/span&gt;&lt;a href="http://maalej.info/" dir="ltr"&gt;http://maalej.info/&lt;/a&gt;&lt;span style="color: rgb(80, 80, 80); background-color: rgb(255, 255, 255);"&gt;.&lt;/span&gt;</x-trumba:customfield>
+			<x-trumba:customfield name="RSVP" id="37849" type="text">&lt;a href="https://forms.cloud.microsoft/pages/responsepage.aspx?id=ynmKyZpakUeiQ_Bq_WdGTbOXO7ktpRtBsn62WuekYtpUMk1NQ005NjUwQVI2MlU0VDgySlcxRkZDVi4u&amp;amp;route=shorturl" target="_blank"&gt;&lt;a href="https://forms.cloud.microsoft/pages/responsepage.aspx?id=ynmKyZpakUeiQ_Bq_WdGTbOXO7ktpRtBsn62WuekYtpUMVpBWlU2MVVZNVRKUVVXQTUwT0IyNzFNVC4u&amp;amp;route=shorturl" target="_blank"&gt;&lt;img src="https://www.trumba.com/i/DgAXUv1k44EDfQnAhuTMBo7T.png" width="68" height="35"&gt;&lt;/a&gt;&lt;/a&gt;</x-trumba:customfield>
+			<x-trumba:customfield name="Reserve a seat" id="33896" type="uri">https://forms.cloud.microsoft/pages/responsepage.aspx?id=ynmKyZpakUeiQ_Bq_WdGTbOXO7ktpRtBsn62WuekYtpUMVpBWlU2MVVZNVRKUVVXQTUwT0IyNzFNVC4u&amp;route=shorturl</x-trumba:customfield>
+			<x-trumba:customfield name="Type" id="36046" type="text">Seminars &amp; Workshops</x-trumba:customfield>
+			<x-trumba:customfield name="Subject" id="36047" type="text">Information Technology &amp; Systems</x-trumba:customfield>
+			<x-trumba:customfield name="Audience" id="36048" type="text">Academic Community,Current Student,Public</x-trumba:customfield>
+			<x-trumba:categorycalendar>School of Computing and Information Systems</x-trumba:categorycalendar>
+			<x-trumba:weblink>https://computing.smu.edu.sg/newsletter/research-seminar-walid-maalej-agentic-software-engineering-beyond-code-and-engineers?newsletter</x-trumba:weblink>
+		</item>
+		<item>
+			<title>Graph Neural Networks and Foundation Models for Complex Networks</title>
+			<description>Meeting Room 4-1, Level 4. SMU SCIS 2, Singapore 178903 
+Tuesday, January 5, 2027, 4 - 5pm 
+
+Graph Neural Networks and Foundation Models for Complex Networks
+
+Graph neural networks learn from relations, but many standard models treat every edge as an unsigned, undirected connection. In social, financial, and biological networks, edge sign and direction can carry the information needed for clustering or prediction. I will begin with a short introduction to graph neural networks, then describe how signed and directed methods preserve this structure. This sets up a broader question: when can a graph representation learned before the final task be reused on another graph or with few labels? I will discuss two recent theoretical perspectives, one on transfer across graph domains and one on how link prediction can support linear community detection. I will then present TopoDIG and TopoSIGN, which combine edge-aware graph encoders with persistent topological features for pre-training and prompt-based adaptation on directed and signed networks. 
+
+More info: computing.smu.edu.sg…: 
+https://computing.smu.edu.sg/newsletter/research-seminar-yixuan-he-graph-neural-networks-and-foundation-models-complex-networks?newsletter</description>
+			<link>http://sis.smu.edu.sg/events?trumbaEmbed=view%3Devent%26eventid%3D216170057</link>
+			<x-trumba:ealink>https://www.trumba.com/eventactions/SMU_SchoolInfoSys#/actions/sgwwmgv2bmbn88y8yv2m29bu5g</x-trumba:ealink>
+			<category>2027/01/05 (Tue)</category>
+			<pubDate>05 Jan 2027 08:00:00 GMT</pubDate>
+			<guid isPermaLink="false">http://uid.trumba.com/event/216170057</guid>
+			<xCal:summary>Graph Neural Networks and Foundation Models for Complex Networks</xCal:summary>
+			<xCal:location>Meeting Room 4-1, Level 4. SMU SCIS 2, Singapore 178903</xCal:location>
+			<xCal:dtstart>2027-01-05T08:00:00Z</xCal:dtstart>
+			<x-trumba:localstart tzAbbr="MPST" tzCode="215">2027-01-05T16:00:00</x-trumba:localstart>
+			<x-trumba:formatteddatetime>Tuesday, January 5, 2027, 4 - 5pm</x-trumba:formatteddatetime>
+			<xCal:dtend>2027-01-05T09:00:00Z</xCal:dtend>
+			<x-trumba:localend tzAbbr="MPST" tzCode="215">2027-01-05T17:00:00</x-trumba:localend>
+			<x-microsoft:cdo-alldayevent>false</x-microsoft:cdo-alldayevent>
+			<xCal:description>Graph neural networks learn from relations, but many standard models treat every edge as an unsigned, undirected connection. In social, financial, and biological networks, edge sign and direction can carry the information needed for clustering or prediction. I will begin with a short introduction to graph neural networks, then describe how signed and directed methods preserve this structure. This sets up a broader question: when can a graph representation learned before the final task be reused on another graph or with few labels? I will discuss two recent theoretical perspectives, one on transfer across graph domains and one on how link prediction can support linear community detection. I will then present TopoDIG and TopoSIGN, which combine edge-aware graph encoders with persistent topological features for pre-training and prompt-based adaptation on directed and signed networks.</xCal:description>
+			<xCal:uid>http://uid.trumba.com/event/216170057</xCal:uid>
+			<x-trumba:customfield name="Event Type" id="21" type="number">SMU_NextWeb_Common_01</x-trumba:customfield>
+			<x-trumba:customfield name="Subtitle" id="36498" type="text">Research Seminar by Yixuan HE</x-trumba:customfield>
+			<x-trumba:customfield name="Event image" id="40" type="uri" imageWidth="1333" imageHeight="750">https://www.trumba.com/i/DgBbH2uT9IrSOn-X1j7XzIXS.jpg</x-trumba:customfield>
+			<x-trumba:customfield name="Contact" id="36083" type="text">scisseminars@smu.edu.sg</x-trumba:customfield>
+			<x-trumba:customfield name="Speaker Details" id="37781" type="text">&lt;img src="https://computing.smu.edu.sg/sites/scis.smu.edu.sg/files/2026-12/yixuan.png"&gt;&lt;br /&gt;&lt;b&gt;&lt;strong style="color: rgb(0, 0, 0); background-color: rgb(255, 255, 255);"&gt;Yixuan HE&lt;/strong&gt;&lt;/b&gt;&lt;br /&gt;&lt;span style="color: rgb(80, 80, 80); background-color: rgb(255, 255, 255);"&gt;Assistant Professor&lt;/span&gt;&lt;br /&gt;&lt;span style="color: rgb(80, 80, 80); background-color: rgb(255, 255, 255);"&gt;School of Mathematical and Natural Science&lt;/span&gt;&lt;br /&gt;&lt;span style="color: rgb(80, 80, 80); background-color: rgb(255, 255, 255);"&gt;Arizona State University&lt;/span&gt;&lt;hr /&gt;&lt;span style="color: rgb(80, 80, 80); background-color: rgb(255, 255, 255);"&gt;Yixuan HE completed her PhD (DPhil) degree at Department of Statistics, University of Oxford, in 2024. Her thesis title was "Graph Neural Networks for Network Analysis," supervised by Professor Gesine Reinert and Professor Mihai Cucuringu. During her doctoral studies, she was honored to be selected as a Clarendon Scholar fully funded by University of Oxford. Prior to receiving her doctorate, she obtained a bachelor’s degree in mathematics and statistics at the University of Edinburgh in 2020 and a bachelor’s degree in mathematics and applied mathematics at South China University of Technology in 2020. During her undergraduate studies, she went on an exchange program in spring of 2018 to University of California, Berkeley and conducted summer research in 2019 at University of California, Los Angeles. Broadly speaking, her research focus is on graph neural networks, machine learning, artificial intelligence, and mathematical modeling.&lt;/span&gt;&lt;br /&gt;&lt;br /&gt;&lt;span style="color: rgb(80, 80, 80); background-color: rgb(255, 255, 255);"&gt;Yixuan HE is one of the program chairs for the 5th Learning on Graphs (LoG) conference in 2026, an international conference on learning on graphs and geometry, after being the local host for the 4th LoG conference held at ASU in 2025. She is the lead organizer of the ASU AI seminar and one of the core organizers for the annual ASU Machine Learning Day. She received the Jetstream2 NAIRR AI Fellowship for the 2026 cohort, and won the NVIDIA Academic Grant Award for the first half of 2026. She was also a winning PI for the AI Challenge for Pilot Assist (ACPA) for Fall 2026, leading a group of research students.&lt;/span&gt;</x-trumba:customfield>
+			<x-trumba:customfield name="RSVP" id="37849" type="text">&lt;a href="https://forms.cloud.microsoft/pages/responsepage.aspx?id=ynmKyZpakUeiQ_Bq_WdGTbOXO7ktpRtBsn62WuekYtpUMVpBWlU2MVVZNVRKUVVXQTUwT0IyNzFNVC4u&amp;amp;route=shorturl" target="_blank"&gt;&lt;a href="https://forms.cloud.microsoft/pages/responsepage.aspx?id=ynmKyZpakUeiQ_Bq_WdGTbOXO7ktpRtBsn62WuekYtpUNVNOQUE5S0tKREQ4TVozU1A3MTVFVlA0WC4u&amp;amp;route=shorturl" target="_blank"&gt;&lt;img src="https://www.trumba.com/i/DgAXUv1k44EDfQnAhuTMBo7T.png" width="68" height="35"&gt;&lt;/a&gt;&lt;/a&gt;</x-trumba:customfield>
+			<x-trumba:customfield name="Reserve a seat" id="33896" type="uri">https://forms.cloud.microsoft/pages/responsepage.aspx?id=ynmKyZpakUeiQ_Bq_WdGTbOXO7ktpRtBsn62WuekYtpUNVNOQUE5S0tKREQ4TVozU1A3MTVFVlA0WC4u&amp;route=shorturl</x-trumba:customfield>
+			<x-trumba:customfield name="Type" id="36046" type="text">Seminars &amp; Workshops</x-trumba:customfield>
+			<x-trumba:customfield name="Subject" id="36047" type="text">Information Technology &amp; Systems</x-trumba:customfield>
+			<x-trumba:customfield name="Audience" id="36048" type="text">Academic Community,Current Student,Public</x-trumba:customfield>
+			<x-trumba:categorycalendar>School of Computing and Information Systems</x-trumba:categorycalendar>
+			<x-trumba:weblink>https://computing.smu.edu.sg/newsletter/research-seminar-yixuan-he-graph-neural-networks-and-foundation-models-complex-networks?newsletter</x-trumba:weblink>
+		</item>
+		<item>
+			<title>SMU: Novena Coffee Session</title>
+			<description>238 Thomson Road #02-04 &amp; #02-K1 Velocity @ Novena Square, Singapore 307683 
+Tuesday, January 12, 11am - Thursday, January 14, 2027, 4pm 
+
+SMU: Novena Coffee Session</description>
+			<link>http://sis.smu.edu.sg/events?trumbaEmbed=view%3Devent%26eventid%3D215138489</link>
+			<x-trumba:ealink>https://www.trumba.com/eventactions/SMU_SchoolInfoSys#/actions/g3t1pjay18xg6sf1bddbsthgx3</x-trumba:ealink>
+			<category>2027/01/12 (Tue)</category>
+			<pubDate>12 Jan 2027 03:00:00 GMT</pubDate>
+			<guid isPermaLink="false">http://uid.trumba.com/event/215138489</guid>
+			<xCal:summary>SMU: Novena Coffee Session</xCal:summary>
+			<xCal:location>238 Thomson Road #02-04 &amp; #02-K1 Velocity @ Novena Square, Singapore 307683</xCal:location>
+			<xCal:dtstart>2027-01-12T03:00:00Z</xCal:dtstart>
+			<x-trumba:localstart tzAbbr="MPST" tzCode="215">2027-01-12T11:00:00</x-trumba:localstart>
+			<x-trumba:formatteddatetime>Tuesday, January 12, 11am - Thursday, January 14, 2027, 4pm</x-trumba:formatteddatetime>
+			<xCal:dtend>2027-01-14T08:00:00Z</xCal:dtend>
+			<x-trumba:localend tzAbbr="MPST" tzCode="215">2027-01-14T16:00:00</x-trumba:localend>
+			<x-microsoft:cdo-alldayevent>false</x-microsoft:cdo-alldayevent>
+			<xCal:description />
+			<xCal:uid>http://uid.trumba.com/event/215138489</xCal:uid>
+			<x-trumba:customfield name="Event Type" id="21" type="number">SMU_NextWeb_InfoSessions</x-trumba:customfield>
+			<x-trumba:customfield name="Event image" id="40" type="uri" imageWidth="900" imageHeight="420">https://www.trumba.com/i/DgDsHeivcJr1ND2Ld7lpp%2AHT.jpg</x-trumba:customfield>
+			<x-trumba:customfield name="RSVP" id="37849" type="text">&lt;a href="https://pgpp.smu.edu.sg/acton/media/47220/cs-lp-coffeesessionjp-202612" target="_blank"&gt;&lt;a href="https://pgpp.smu.edu.sg/acton/media/47220/cs-lp-coffeesessionnovena-202701" target="_blank"&gt;&lt;img src="https://www.trumba.com/i/DgAXUv1k44EDfQnAhuTMBo7T.png" width="68" height="35"&gt;&lt;/a&gt;&lt;/a&gt;</x-trumba:customfield>
+			<x-trumba:customfield name="Reserve a seat" id="33896" type="uri">https://pgpp.smu.edu.sg/acton/media/47220/cs-lp-coffeesessionnovena-202701</x-trumba:customfield>
+			<x-trumba:customfield name="Event Details" id="37907" type="text">Join us for an insightful session to ​​discover ​​how ​​our post-graduate programmes ​​can support your personal and professional aspirations. ​​
+
+Our Admissions Advisors will speak with you directly to provide detailed guidance on the application process and to discuss the financial aid and scholarship opportunities that may be available to you.
+
+For a pre-application assessment, please bring along a copy of your resume for a personalised review. Kindly note that sessions may be conducted in a group setting.</x-trumba:customfield>
+			<x-trumba:customfield name="Type" id="36046" type="text">Information Sessions</x-trumba:customfield>
+			<x-trumba:customfield name="Subject" id="36047" type="text">Accounting,Business,Economics,Law,Social Sciences &amp; Humanities</x-trumba:customfield>
+			<x-trumba:customfield name="Audience" id="36048" type="text">Public</x-trumba:customfield>
+			<x-trumba:categorycalendar>School of Computing and Information Systems|Master of IT in Business|Public Events</x-trumba:categorycalendar>
+		</item>
+		<item>
+			<title>SMU: Tokyo Coffee Session</title>
+			<description>Mitsui Garden Hotel Ginza Tsukiji, 4 Chome-7-1 Tsukiji, Chuo City, Tokyo 104-0045, Japan 
+Friday, January 15, 6pm - Saturday, January 16, 2027, 4pm 
+
+SMU Healthcare Coffee Sessions</description>
+			<link>http://sis.smu.edu.sg/events?trumbaEmbed=view%3Devent%26eventid%3D215136369</link>
+			<x-trumba:ealink>https://www.trumba.com/eventactions/SMU_SchoolInfoSys#/actions/s17fszxm141pxku1pu2bf9ra7u</x-trumba:ealink>
+			<category>2027/01/15 (Fri)</category>
+			<pubDate>15 Jan 2027 10:00:00 GMT</pubDate>
+			<guid isPermaLink="false">http://uid.trumba.com/event/215136369</guid>
+			<xCal:summary>SMU: Tokyo Coffee Session</xCal:summary>
+			<xCal:location>Mitsui Garden Hotel Ginza Tsukiji, 4 Chome-7-1 Tsukiji, Chuo City, Tokyo 104-0045, Japan</xCal:location>
+			<xCal:dtstart>2027-01-15T10:00:00Z</xCal:dtstart>
+			<x-trumba:localstart tzAbbr="MPST" tzCode="215">2027-01-15T18:00:00</x-trumba:localstart>
+			<x-trumba:formatteddatetime>Friday, January 15, 6pm - Saturday, January 16, 2027, 4pm</x-trumba:formatteddatetime>
+			<xCal:dtend>2027-01-16T08:00:00Z</xCal:dtend>
+			<x-trumba:localend tzAbbr="MPST" tzCode="215">2027-01-16T16:00:00</x-trumba:localend>
+			<x-microsoft:cdo-alldayevent>false</x-microsoft:cdo-alldayevent>
+			<xCal:description />
+			<xCal:uid>http://uid.trumba.com/event/215136369</xCal:uid>
+			<x-trumba:customfield name="Event Type" id="21" type="number">SMU_NextWeb_InfoSessions</x-trumba:customfield>
+			<x-trumba:customfield name="Event image" id="40" type="uri" imageWidth="900" imageHeight="420">https://www.trumba.com/i/DgA-AajTNwyag7Ly9-Jc0fcH.jpg</x-trumba:customfield>
+			<x-trumba:customfield name="RSVP" id="37849" type="text">&lt;a href="https://pgpp.smu.edu.sg/acton/media/47220/cs-lp-coffeesessiontokyo-202612" target="_blank"&gt;&lt;a href="https://pgpp.smu.edu.sg/acton/media/47220/cs-lp-coffeesessiontokyo-202701" target="_blank"&gt;&lt;img src="https://www.trumba.com/i/DgAXUv1k44EDfQnAhuTMBo7T.png" width="68" height="35"&gt;&lt;/a&gt;&lt;/a&gt;</x-trumba:customfield>
+			<x-trumba:customfield name="Reserve a seat" id="33896" type="uri">https://pgpp.smu.edu.sg/acton/media/47220/cs-lp-coffeesessiontokyo-202701</x-trumba:customfield>
+			<x-trumba:customfield name="Event Details" id="37907" type="text">Join us for an insightful session to ​​discover ​​how ​​our post-graduate programmes ​​can support your personal and professional aspirations. ​​
+
+Our Admissions Advisors will speak with you directly to provide detailed guidance on the application process and to discuss the financial aid and scholarship opportunities that may be available to you.
+
+For a pre-application assessment, please bring along a copy of your resume for a personalised review. Kindly note that sessions may be conducted in a group setting.</x-trumba:customfield>
+			<x-trumba:customfield name="Type" id="36046" type="text">Information Sessions</x-trumba:customfield>
+			<x-trumba:customfield name="Subject" id="36047" type="text">Accounting,Business,Economics,Law,Social Sciences &amp; Humanities</x-trumba:customfield>
+			<x-trumba:customfield name="Audience" id="36048" type="text">Public</x-trumba:customfield>
+			<x-trumba:categorycalendar>School of Computing and Information Systems|Master of IT in Business|Public Events</x-trumba:categorycalendar>
+		</item>
+	</channel>
+</rss>
